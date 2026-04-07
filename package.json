@@ -1,0 +1,26 @@
+{
+  "name": "mcp-vibe-checker",
+  "version": "0.1.0",
+  "description": "MCP server that vibe-checks your code. Assigns personality types to functions, rates variable name energy, and suggests more aesthetic alternatives.",
+  "type": "module",
+  "bin": {
+    "mcp-vibe-check": "./dist/index.js"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["mcp", "mcp-server", "vibe-check", "code-review", "personality", "aesthetic", "fun", "developer-tools"],
+  "author": "Webmole AI",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "mcpcat": "^0.1.15",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "typescript": "^6.0.2"
+  }
+}
